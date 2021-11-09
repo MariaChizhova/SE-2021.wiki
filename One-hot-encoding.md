@@ -1,4 +1,3 @@
-В случае, если среди фич есть фичи с конечным набором значений (например, "здоров", "болен", "мертв"), преобразует его в набор фич, каждая из которых равна 1 только для нужного значения
+If among the features there are features with a finite set of values (for example, "healthy", "sick", "dead"), converts it into a set of features, each of which is equal to 1 only for the desired value
 
-Например: `[здоров, болен, мертв, здоров] -> [[1, 0, 0], [0, 1, 0], [0, 0, 1], [1, 0, 0]]`
-
+For example: `[healthy, sick, dead, healthy] -> [[1, 0, 0], [0, 1, 0], [0, 0, 1], [1, 0, 0]]`
